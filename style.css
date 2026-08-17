@@ -636,17 +636,17 @@ nav .name-link {
 
 #more:active {
   box-shadow: -3px 3px;
-  margin-left: 0.25rem;
+  transform: translateX(0.25rem);
 }
 
 .work-item:active {
   box-shadow: -3px 3px;
-  margin-left: 0.25rem;
+  transform: translateX(3px);
 }
 
 .skill-card:active{
   box-shadow: -3px 3px;
-  margin-left: 0.25rem;
+  transform: translateX(3px);
 }
 
 }
