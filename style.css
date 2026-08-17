@@ -397,6 +397,8 @@ nav .name-link {
   transform: translateX(0.25rem);
 }
 
+
+
 .resume-main hr {
   margin: 0 8rem;
   border: 0.05rem solid var(--text-color);
@@ -626,4 +628,25 @@ nav .name-link {
   .resume-main hr {
     margin: 0 3rem;
   }
+
+  .resume-container button:active {
+  box-shadow: -3px 3px;
+  transform: translateX(0.25rem);
+}
+
+#more:active {
+  box-shadow: -3px 3px;
+  margin-left: 0.25rem;
+}
+
+.work-item:active {
+  box-shadow: -3px 3px;
+  margin-left: 0.25rem;
+}
+
+.skill-card:active{
+  box-shadow: -3px 3px;
+  margin-left: 0.25rem;
+}
+
 }
